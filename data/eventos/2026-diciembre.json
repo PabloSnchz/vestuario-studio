@@ -1586,7 +1586,7 @@
         {
           "nro": 2,
           "monto": 35000,
-          "pagado": false,
+          "pagado": true,
           "fecha": null
         }
       ],
